@@ -32,7 +32,7 @@ group :development, :test do
   gem "factory_bot_rails", "~> 6.4"
   gem "faker", "~> 3.3"
   gem "shoulda-matchers", "~> 8.0"
-  gem "webmock", "~> 3.23"
+  gem "webmock", "~> 3.26"
   gem "bullet"
   gem "rails_best_practices", require: false
 end
